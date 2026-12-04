@@ -102,3 +102,7 @@
 .acolyte-global-brand-mark { object-fit: contain; }
 @media (max-width: 760px) { .acolyte-nav-cta { display: none; } }
 .acolyte-hocus-link { white-space: nowrap; }
+
+/* Lisibilité, lot 3 (04/12/2026) : en-têtes du menu en terracotta « texte » (3,0 → 6,4) et marque à 12 px. */
+.acolyte-global-header .site-nav-panel-heading p { color: #953d22; font-size: 12px; }
+.acolyte-global-brand small { font-size: 12px; }

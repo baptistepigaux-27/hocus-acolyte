@@ -942,3 +942,22 @@ body.module-mode .topbar-navigation, body.module-mode .status-dot, body.module-m
 }
 .hero-ask-station span { font-size: 11px; }
 .sidebar-header .eyebrow { color: var(--terra-text); }
+
+/* ===== Lisibilité, lot 3 (audit du 4 décembre 2026) =====
+   Le lot 1 posait 12 px sur les sur-titres de l'accueil, mais « .app-shell small, .app-shell .eyebrow… »
+   (plus spécifique) les ramenait à 11 px : ces règles passent par .app-shell. Contrastes restants :
+   bouton corail à texte blanc (3,4), carte corail (2,7), étapes inactives du chat (3,0). */
+.app-shell .home-kicker, .app-shell .home-section-heading .home-kicker { font-size: 12px; letter-spacing: .08em; }
+.app-shell .home-button { font-size: 12px; letter-spacing: .05em; }
+.app-shell .home-button-primary { color: var(--ink); }                 /* encre sur corail : 5,7 */
+.app-shell .home-button-primary:hover { color: #fff; }
+.app-shell .home-card-terra { background: #b8492c; border-color: #b8492c; } /* blanc sur corail foncé : 5,2 */
+.app-shell .home-card-terra p { color: #fff; }
+.app-shell .home-module-card p { color: #50504c; }                     /* 4,3 → 6,6 */
+.app-shell .eq-steps li { font-size: 12px; color: rgba(245, 241, 234, .6); } /* 3,0 → 6,6 */
+.app-shell .eq-steps li.is-done { color: rgba(245, 241, 234, .78); }
+.app-shell .eq-steps li.is-active { color: var(--paper); }
+.app-shell .home-module-card > span, .app-shell .home-module-card > b, .app-shell .acolyte-bridge-card > b { font-size: 12px; }
+.app-shell .al-station > small, .app-shell .hero-ask-help > button { font-size: 13px; }
+/* Seconde passe : sur-titres de l'accueil restés à 11 px. */
+.app-shell :is(.hero-ask-label, .eq-chat-head, .acolyte-bridge-card span, .hero-case-kicker, .al-kicker, .home-rail-label, .home-card-top) { font-size: 12px; }
