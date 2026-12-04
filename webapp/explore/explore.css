@@ -319,3 +319,5 @@ a { color: inherit; }
 .cadre-level b { font-size: 14px; }
 .explore-hero-note p { font-size: 15px; }
 @media (max-width: 760px) { .explore-brand { font-size: 12px; } .explore-footer { font-size: 12px; } }
+/* Seconde passe : carte « point de départ » corail (4,4 → 5,7). */
+.detail-hocus-card.is-entry span, .detail-hocus-card.is-entry p { color: #101820; }

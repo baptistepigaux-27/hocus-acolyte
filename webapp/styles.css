@@ -959,3 +959,5 @@ body.module-mode .topbar-navigation, body.module-mode .status-dot, body.module-m
 .app-shell .eq-steps li.is-active { color: var(--paper); }
 .app-shell .home-module-card > span, .app-shell .home-module-card > b, .app-shell .acolyte-bridge-card > b { font-size: 12px; }
 .app-shell .al-station > small, .app-shell .hero-ask-help > button { font-size: 13px; }
+/* Seconde passe : sur-titres de l'accueil restés à 11 px. */
+.app-shell :is(.hero-ask-label, .eq-chat-head, .acolyte-bridge-card span, .hero-case-kicker, .al-kicker, .home-rail-label, .home-card-top) { font-size: 12px; }
