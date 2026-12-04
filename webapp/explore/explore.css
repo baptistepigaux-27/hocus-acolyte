@@ -300,3 +300,22 @@ a { color: inherit; }
 /* 09/11/2026 : l'écran de chargement occupe la hauteur de l'écran, le pied de page ne saute plus (CLS). */
 .explore-loading { min-height: 100vh; }
 .explore-loading h1 { margin: 0 0 18px; color: var(--explore-ink, inherit); font: 400 clamp(32px, 5vw, 64px)/1 var(--explore-serif, Georgia, serif); }
+
+/* ===== Lisibilité, lot 3 (audit du 4 décembre 2026) =====
+   Le catalogue et les fiches se lisent : le texte des cartes et des fiches passe de 13 à 15 px,
+   les micro-libellés de 10-11 à 12 px. Les cartes gardent leurs 3 lignes de résumé. */
+.explore-card-problem { font-size: 15px; line-height: 1.42; }
+.explore-card-meta span, .explore-card-meta span b, .explore-card-open { font-size: 12.5px; }
+.explore-card-number, .explore-card-badges .proof-badge, .explore-filter > span { font-size: 12px; }
+.explore-proof-key small, .sky-legend small, .explore-footer span { font-size: 12.5px; }
+.detail-quiet, .detail-undocumented > p:not(.detail-label), .detail-undocumented .detail-list li { font-size: 15px; line-height: 1.5; }
+.detail-proof-panel p, .detail-aside-card p, .detail-hocus-card p, .detail-steps p { font-size: 15px; line-height: 1.5; }
+.detail-proof-panel small, .detail-aside-card small { font-size: 12px; }
+.detail-facts small, .detail-results span, .detail-related-grid span, .detail-related-grid small, .detail-bridge span, .detail-launch-grid small { font-size: 12px; }
+.detail-facts strong { font-size: 15px; }
+.detail-sub-label, .detail-section-title { font-size: 12.5px; }
+.detail-source small { font-size: 13px; }
+.glossary-card p, .cadre-level p, .ad-option span, .ad-axis-label { font-size: 15px; }
+.cadre-level b { font-size: 14px; }
+.explore-hero-note p { font-size: 15px; }
+@media (max-width: 760px) { .explore-brand { font-size: 12px; } .explore-footer { font-size: 12px; } }
